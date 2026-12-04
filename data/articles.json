@@ -1,5 +1,38 @@
 [
   {
+    "id": "inss-https-www-gov-br-inss-pt-br-direitos-e-deveres-beneficios-por-incapacidade",
+    "title": "Benefícios por incapacidade",
+    "summary": "Atualização identificada na fonte oficial. Consulte a publicação original para o conteúdo completo.",
+    "source": "INSS",
+    "url": "https://www.gov.br/inss/pt-br/direitos-e-deveres/beneficios-por-incapacidade",
+    "category": "Previdência & Benefícios",
+    "priority": "KNOWLEDGE",
+    "published_at": null,
+    "collected_at": "2026-12-04T08:23:03.260Z"
+  },
+  {
+    "id": "inss-https-www-gov-br-inss-pt-br-direitos-e-deveres-beneficios-por-incapacidade-beneficios-concedidos-ou-reativados-por-decisao-judicial",
+    "title": "Benefícios concedidos ou reativados por decisão judicial",
+    "summary": "Atualização identificada na fonte oficial. Consulte a publicação original para o conteúdo completo.",
+    "source": "INSS",
+    "url": "https://www.gov.br/inss/pt-br/direitos-e-deveres/beneficios-por-incapacidade/beneficios-concedidos-ou-reativados-por-decisao-judicial",
+    "category": "Previdência & Benefícios",
+    "priority": "FOLLOW",
+    "published_at": null,
+    "collected_at": "2026-12-04T08:23:03.260Z"
+  },
+  {
+    "id": "ministerio-do-trabalho-e-emprego-https-www-gov-br-trabalho-e-emprego-pt-br-noticias-e-conteudo-2026-dezembro-luiz-marinho-defende-atuacao-conjunta-para-garantir-trabalho-decente-nos-grandes-eventos",
+    "title": "Luiz Marinho defende atuação conjunta para garantir trabalho decente nos grandes eventos",
+    "summary": "Atualização identificada na fonte oficial. Consulte a publicação original para o conteúdo completo.",
+    "source": "Ministério do Trabalho e Emprego",
+    "url": "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/dezembro/luiz-marinho-defende-atuacao-conjunta-para-garantir-trabalho-decente-nos-grandes-eventos",
+    "category": "Legislação & Normas",
+    "priority": "KNOWLEDGE",
+    "published_at": null,
+    "collected_at": "2026-12-04T08:23:00.988Z"
+  },
+  {
     "id": "cni-conexao-trabalho-https-conexaotrabalho-portaldaindustria-com-br-noticias-detalhe-seguranca-e-saude-do-trabalho-geral-voce-sabia-que-nova-nr-10-estabelece-diferentes-modalidades-de-treinamento-em-seguranca-eletrica",
     "title": "Você sabia que a nova NR-10 estabelece diferentes modalidades de treinamento em segurança elétrica?",
     "summary": "Atualização identificada na fonte oficial. Consulte a publicação original para o conteúdo completo.",
